@@ -1,0 +1,6 @@
+[submodule "ext"]
+	path = ext
+	url = https://oob.connectumo.com/p179637753526479/submodule.git
+[submodule "loc"]
+	path = loc
+	url = http://d17963775354681.rbz.connectumo.com/loc.git
